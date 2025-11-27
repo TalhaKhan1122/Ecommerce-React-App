@@ -1,0 +1,25 @@
+.banner {
+  display: flex;
+  /* border: 1px solid orange; */
+  width: 100vw;
+  flex-direction: column;
+  gap: 1rem;
+  /* background-color: blue; */
+  height: 20.5rem;
+  justify-content: center;
+  align-items: center;
+  background-image: url("../../public/images/Rectangle\ 1.png");
+  background-size: cover;
+  object-fit: contain;
+  & h1 {
+    font-size: 50px;
+    font-weight: 500;
+  }
+}
+.paragraph-banner {
+  font-size: 900;
+  font-weight: 500;
+}
+.span-element {
+  color: gray;
+}

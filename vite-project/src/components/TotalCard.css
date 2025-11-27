@@ -1,0 +1,45 @@
+.section-cart-right {
+  width: 23%;
+  height: 80%;
+  border-radius: 10px;
+  display: flex;
+
+  /* justify-content: center; */
+  align-items: center;
+  flex-direction: column;
+  gap: 2rem;
+  background-color: rgb(254, 249, 229);
+  /* border: 1px solid orange; */
+}
+
+.subtotal {
+  width: 70%;
+  height: 20%;
+  /* border: 1px solid orange; */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  justify-content: space-between;
+  /* justify-content: center; */
+  /* gap: 3rem; */
+}
+.total {
+  width: 70%;
+  height: 20%;
+  /* border: 1px solid orange; */
+  justify-content: center;
+  align-items: center;
+  justify-content: space-between;
+  display: flex;
+}
+
+.checkout {
+  width: 50%;
+  border-radius: 10px;
+  background-color: rgb(254, 249, 229);
+  height: 20%;
+  margin-bottom: 2rem;
+  border: 1px solid black;
+  font-size: 20px;
+  cursor: pointer;
+}

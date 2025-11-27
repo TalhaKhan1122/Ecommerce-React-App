@@ -1,0 +1,146 @@
+body {
+  position: relative;
+}
+header {
+  padding: 0px 20px;
+  position: fixed;
+  top: 0;
+  left: 0;
+  z-index: 99999;
+  width: 100vw;
+  height: 75px;
+  background-color: white;
+  display: flex;
+  /* background-color: aqua; */
+  justify-content: space-between;
+  align-items: center;
+  /* align-items: center; */
+  /* box-shadow: 0px 0px 1px black; */
+  /* border: 1px solid purple; */
+}
+.outerdiv {
+  display: flex;
+  width: 100%;
+  /* border: 1px solid orange; */
+  justify-content: end;
+  align-items: center;
+  padding-right: 100px;
+  gap: 200px;
+}
+.outerdiv ul li {
+  cursor: pointer;
+  color: black;
+  font-size: 21px;
+}
+header ul {
+  display: flex;
+  align-items: center;
+  gap: 3rem;
+  justify-content: center;
+}
+li {
+  font-size: 1.2rem;
+  color: black;
+}
+#nav-ul {
+  gap: 70px;
+  font-size: 10px;
+  color: black;
+  font-weight: 400;
+}
+#nav-ul-2 {
+  font-size: 50px;
+}
+sup {
+  background-color: red;
+  border-radius: 50px;
+  position: absolute;
+  height: 20px;
+  width: 20px;
+  padding: 6px 10px;
+  font-size: 12px;
+  top: -14px;
+  left: 23px;
+  z-index: 999;
+  margin-bottom: 20px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.image-shopMart {
+  width: 30%;
+  object-fit: contain;
+  background-color: white;
+  height: 90%;
+  /* border: 1px solid orange; */
+}
+
+.shopMart-logo {
+  display: flex;
+  width: 100%;
+  height: 100%;
+  gap: 1rem;
+}
+.heading-content {
+  /* border: 1px solid purple; */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 50%;
+  height: 100%;
+}
+.logo-content {
+  /* border: 1px solid purple; */
+  width: 20%;
+  height: 100%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.cart-container {
+  width: 30%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  height: 100%;
+  /* border: 1px solid purple; */
+}
+
+.signup,
+.login,
+.logout {
+  margin-top: 10px;
+  padding: 7px 18px;
+  background-color: #4caf50;
+  color: white;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+}
+.buttons {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 1rem;
+}
+
+.user-profile {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  width: 115px;
+  height: 35px;
+  /* border: 1px solid orange; */
+}
+.user {
+  width: 100%;
+  height: 100%;
+  /* border: 1px solid black; */
+  border-radius: 50px;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 20px;
+  font-weight: 550;
+  background-color: rgba(220, 221, 236, 24.437);
+}

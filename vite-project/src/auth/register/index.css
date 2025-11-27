@@ -1,0 +1,63 @@
+body {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  background-color: whitesmoke;
+  gap: 2rem;
+  align-items: center;
+  width: 27vw;
+  border-radius: 10px;
+
+  height: 70vh;
+  /* border: 1px solid orange; */
+  &div {
+    gap: 2rem;
+  }
+}
+.email {
+  display: flex;
+  flex-direction: column;
+}
+.password {
+  display: flex;
+  flex-direction: column;
+}
+.heading {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+.input-email {
+  width: 300px;
+}
+.input-password {
+  width: 300px;
+}
+.main-content {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+}
+.button {
+  width: 270px;
+  cursor: pointer;
+  background-color: rgb(60, 117, 210);
+  height: 43px;
+  border-radius: 10px;
+  /* border: 1px solid orange; */
+  border: none;
+  &:hover {
+    background-color: rgb(60, 82, 236);
+  }
+}
+.button-div {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}

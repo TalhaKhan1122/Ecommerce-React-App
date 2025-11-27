@@ -1,0 +1,25 @@
+.policy {
+  width: 100vw;
+  height: 16rem;
+  background-color: rgb(250, 244, 244);
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  & div {
+    width: 25%;
+    height: 100%;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+    gap: 1rem;
+    /* border: 1px solid orange; */
+    & h1 {
+      font-family: "Roboto", sans-serif;
+    }
+    & p {
+      font-size: 22px;
+      color: gray;
+    }
+  }
+}
